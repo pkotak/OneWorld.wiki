@@ -1,1 +1,1 @@
-Embed
+[[images/sequence_diagram/User-User.jpg]]
