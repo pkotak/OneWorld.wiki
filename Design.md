@@ -1,5 +1,5 @@
 ### Class Diagram
-![](images/sequence_diagram/Class\ Diagram.jpg)
+![](images/sequence_diagram/Class_Diagram.png)
 
 ### User Sequence Diagram 
 ![](images/sequence_diagram/User_Sequence.jpg)
