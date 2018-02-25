@@ -1,6 +1,7 @@
+### Overview
 This project is an attempt towards building a system that helps users learn, discover and review places they have been to or planning to go. A plethora of information can be found on various websites, our system aims to give users the ability to save their trips plan on deciding holiday destinations recommendations by verified reviewers.
 
-* Domain Objects include: 
+### Domain Objects  
   * City
   * Country
   * Destinations
