@@ -11,7 +11,7 @@
 ![](images/sequence_diagram/Admin_Sequence.jpg)
 
 ### System to API Sequence Diagram
-![System to API Sequence Diagram](images/sequence_diagram/System-API.jpg)
+![](images/sequence_diagram/System-API.jpg)
 
 
 
