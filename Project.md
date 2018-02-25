@@ -1,9 +1,11 @@
+### Overview
 This project is an attempt towards building a system that helps users learn, discover and review places they have been to or planning to go. A plethora of information can be found on various websites, our system aims to give users the ability to save their trips plan on deciding holiday destinations recommendations by verified reviewers.
 
-* Domain Objects include: 
+### Domain Objects  
   * City
   * Country
   * Destinations
+  * State
   * Trips
   * Reviews
   * Likes
@@ -24,9 +26,7 @@ There are three types of users of the system. Some of the ways they interact wit
   * Can comment on another user’s comment about his property
   * Can like another user’s review comment
 
-
 ### Relationships between users and domain objects:
-
 * **_City_**:
   * View city
   * Users can compare cities
@@ -34,6 +34,9 @@ There are three types of users of the system. Some of the ways they interact wit
 * **_Country_**:
   * View country
   * Users can add country to trip (registered user)
+* **_State_**:
+  * View state
+  * Users can add state to trip (registered user)
 * **_Destination_**:
   * View destination
   * Review destinations (registered user)
@@ -48,8 +51,6 @@ There are three types of users of the system. Some of the ways they interact wit
 * **_Person_**:
   * Follow person (registered user)
 
-
-
 ### Relationships between domain objects with other domain objects:
 * **_City_**:
   * Self-compare cities
@@ -61,6 +62,9 @@ There are three types of users of the system. Some of the ways they interact wit
   * Viewed by user
   * Destinations can be reviewed
   * Destinations can be added to trips
+* **_State_**:
+  * Can be added to trips
+  * Can be viewed by user
 * **_Trip_**:
   * Can contain restaurants
   * Can contain hotels
@@ -74,6 +78,7 @@ There are three types of users of the system. Some of the ways they interact wit
   * Can follow another user
   * Can write reviews
   * Can like reviews
+  * Can create trips
 
 
 
